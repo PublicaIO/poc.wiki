@@ -8,4 +8,4 @@ _Notes:_
 
 _For the proof of concept we decided to simplify the reader, however in the future we want to allow to upload a variety of existing book formats._
 
-_In the future you will be able to Sell or Transfer your tokens, however for the proof of concept that wasn't implemented_
+_In the future you will be able to Sell or Transfer your tokens, however that wasn't a task for this proof of concept_
