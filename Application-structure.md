@@ -1,8 +1,8 @@
-In this article we will go through the technological stack, structure and components of the application. There are multiple things in this application which are not secure, and we are aware of that. Making this app bulletproof was not the task of the exercise. I will also note all the insecure places we are aware of during our journey through these pages.
+In this article we will go through the technology stack, structure and components of the application. There are multiple things in this application which are not following the best security practices, and we are aware of that. Making this app bulletproof was not the task of the exercise. We will also note all the insecure places we are aware of during our journey through these pages.
 
 ## Technology stack
 
-In this PoC we used well known technological stack, because we wanted to bring this working platform to you as soon as possible:
+In this PoC we used a well known technology stack, as we wanted to bring this working platform to you as soon as possible:
 
 * Laravel
 * Vue.js
@@ -11,7 +11,7 @@ In this PoC we used well known technological stack, because we wanted to bring t
 
 ## Components
 
-Client side and server side of the application is boilerplate Laravel 5.5 with Vue.js so I assume this is not the information you are looking for.
+Client side and server side of the application is a boilerplate Laravel 5.5 with Vue.js.
 
 ### Blockchain interaction layer
 
