@@ -2,34 +2,32 @@ Welcome! In this document we will introduce you to to Publica Proof-of-Concept.
 
 You will find your way around the docs on the right hand side navigation bar or see the table of contents below:
 
-Introduction
+* [Installation](https://github.com/PublicaIO/poc/wiki/Installation)
 
-Installation
+* [Application structure](https://github.com/PublicaIO/poc/wiki/Application-structure)
 
-Application structure
+* [User journey](https://github.com/PublicaIO/poc/wiki/Authentication)
 
-User journey
+  * [Authentication](https://github.com/PublicaIO/poc/wiki/Authentication)
 
-Authentication
+  * [Author](https://github.com/PublicaIO/poc/wiki/Author's-dashboard)
 
-Author
+    * [Dashboard](https://github.com/PublicaIO/poc/wiki/Author's-dashboard)
 
-Dashboard
+    * [Publish book](https://github.com/PublicaIO/poc/wiki/Publish-a-book)
 
-Publish book
+    * [Upload manuscript](https://github.com/PublicaIO/poc/wiki/Upload-manuscript)
 
-Upload manuscript
+  * [Reader](https://github.com/PublicaIO/poc/wiki/Purchase-a-book)
 
-Reader
+    * [Purchase a book](https://github.com/PublicaIO/poc/wiki/Purchase-a-book)
 
-Purchase book
+    * [Read a purchased book](https://github.com/PublicaIO/poc/wiki/Read-a-purchased-book)
 
-Read book
+* [Blockchain Managers](https://github.com/PublicaIO/poc/wiki/Blockchain-managers)
 
-Blockchain Managers
+  * [Blockchain manager](https://github.com/PublicaIO/poc/wiki/Blockchain-manager)
 
-Blockchain manager
+  * [Pebble manager](https://github.com/PublicaIO/poc/wiki/Pebble-manager)
 
-Pebble manager
-
-Read manager
+  * [Read manager](https://github.com/PublicaIO/poc/wiki/Read-manager)
