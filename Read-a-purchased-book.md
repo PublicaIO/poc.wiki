@@ -2,7 +2,7 @@ After user made a purchase of the book he will be able to find it in his dashboa
 
 When user enters the reader page we will send request to a book contract where we will check if user actually have the balance of the tokens on his address.
 
-In case if user have Read tokens on his account assigned to specified contract we will generate temporary link which will be used to display book to the user.
+In case if the user has the Read tokens on his account which are assigned to the books contract, we will generate a temporary signed URL which will be used to display this book to the user.
 
 _Notes:_
 
