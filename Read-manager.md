@@ -1,8 +1,8 @@
 Read manager is responsible for direct blockchain interaction with the Read \(Book\) contract.
 
-The source of contract that is used during development located in:  
-`contracts/ReadToken.sol` - The contract is exactly the same as the live one  
-`build/contracts/ReadToken.json` - Compiled, JSON version of the contract
+The source of the contract that was used during development is located in:  
+`contracts/ReadToken.sol` - This contract is exactly the same as the live one  
+`build/contracts/ReadToken.json` - Compiled JSON version of the contract
 
 ---
 
@@ -28,7 +28,7 @@ Method will return or assign instance of a contract based on provided address in
 createInstance(owner, author, description, title, price, totalTokens, saleEndDate)
 ```
 
-Method will create a new instance of a contract and deploy it to blockchain network
+Method will create a new instance of the contract and deploy it to blockchain network
 
 `owner` - wallet address of the user who will be contract owner
 
