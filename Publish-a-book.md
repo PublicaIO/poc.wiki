@@ -4,13 +4,13 @@ First step in order to publish a book is book creation in our system. It consist
 
 `Component Create.vue ; Method called: saveBook`
 
-#### Make Public
+#### Make it Public
 
 After you have filled in all the information about your book and its crowdsale, it's time to make it public. Your book profile page will become available for everyone and you can start working on your marketing campaign. It is important to note that, by making your book public, you do not start the actual crowdsale - that is the next step of the journey.
 
 `Component Create.vue ; Method called: makePublic`
 
-#### Start Crowdsale
+#### Start the Crowdsale
 
 If this is the first book that the author is publishing - a KYC \(Know Your Customer\) procedure must be completed.
 
