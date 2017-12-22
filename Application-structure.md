@@ -1,4 +1,4 @@
-In this article we will go through the technology stack, structure and components of the application. There are multiple things in this application which are not following the best security practices, and we are aware of that. Making this app bulletproof was not the task of the exercise. We will also note all the insecure places we are aware of during our journey through these pages.
+In this article we will go through the technology stack, structure and components of the application. There are multiple things in this application which are not following the best security practices, and we are aware of that. Making this app bulletproof was not the task of the exercise. 
 
 ## Technology stack
 
