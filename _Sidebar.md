@@ -10,7 +10,7 @@
 
     * [Dashboard](https://github.com/PublicaIO/poc/wiki/Author's-dashboard)
 
-    * [Publish book](https://github.com/PublicaIO/poc/wiki/Publish-a-book)
+    * [Publish a book](https://github.com/PublicaIO/poc/wiki/Publish-a-book)
 
     * [Upload manuscript](https://github.com/PublicaIO/poc/wiki/Upload-manuscript)
 
