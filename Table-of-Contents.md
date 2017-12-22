@@ -1,0 +1,29 @@
+* [Installation](https://github.com/PublicaIO/poc/wiki/Installation)
+
+* [Application structure](https://github.com/PublicaIO/poc/wiki/Application-structure)
+
+* [User journey](https://github.com/PublicaIO/poc/wiki/Authentication)
+
+  * [Authentication](https://github.com/PublicaIO/poc/wiki/Authentication)
+
+  * [Author](https://github.com/PublicaIO/poc/wiki/Author's-dashboard)
+
+    * [Dashboard](https://github.com/PublicaIO/poc/wiki/Author's-dashboard)
+
+    * [Publish book](https://github.com/PublicaIO/poc/wiki/Publish-a-book)
+
+    * [Upload manuscript](https://github.com/PublicaIO/poc/wiki/Upload-manuscript)
+
+  * [Reader](https://github.com/PublicaIO/poc/wiki/Purchase-a-book)
+
+    * [Purchase a book](https://github.com/PublicaIO/poc/wiki/Purchase-a-book)
+
+    * [Read a purchased book](https://github.com/PublicaIO/poc/wiki/Read-a-purchased-book)
+
+* [Blockchain Managers](https://github.com/PublicaIO/poc/wiki/Blockchain-managers)
+
+  * [Blockchain manager](https://github.com/PublicaIO/poc/wiki/Blockchain-manager)
+
+  * [Pebble manager](https://github.com/PublicaIO/poc/wiki/Pebble-manager)
+
+  * [Read manager](https://github.com/PublicaIO/poc/wiki/Read-manager)
