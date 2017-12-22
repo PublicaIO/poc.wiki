@@ -1,9 +1,8 @@
-We implemented 3 web3 wrappers for various direct blockchain interactions.
+We have implemented 3 different web3 wrappers for various direct blockchain interactions.
 
-```
-Blockchain
-Pebble
-Read
-```
+* Blockchain manager
+* Pebble manager
+* Read manager
 
-We wanted to give us ability in future to easily switch from web3 if that would be required and abstract multiple actions to provide consistent request flow.
+
+We wanted to give us the ability to easily switch from web3 in the future, in case that would be required. We achieve that by abstracting multiple actions to provide consistent request flow.
