@@ -7,4 +7,4 @@ AWS_DEFAULT_REGION=
 AWS_BUCKET=
 ```
 
-When the author press "Upload Manuscript" and provides his book file we will upload it to Amazon S3 bucket and share it from there.
+When the author presses "Upload Manuscript" and provides his book file, we upload it to Amazon S3 bucket and share it from there.
