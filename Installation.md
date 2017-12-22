@@ -49,14 +49,14 @@ export default {
 
 This is file with global settings we use in the project. We are well aware that password should not be here.
 
-In order to deploy contract you need:
+In order to deploy contract you need to:
 
 1. Update config with correct provider address
 2. Create a deployer account and make sure it has ether, because deployer will pay for the contract deployment
 3. Update config with deployer address and password
-4. Now you can trigger `app.__vue__.createPblContract()` which will deploy PBL test contract
-5. Update config with deployed PBL test contract address
-6. Now to receive 1000 PBLs on your account in PBL test contract you can trigger `app.__vue__.receivePbls()` function
+4. Trigger `app.__vue__.createPblContract()` which will actually deploy PBL test contract
+5. Update config with deployed the contract's address
+6. Now, to receive 1000 PBLs on your account in PBL test contract you can trigger `app.__vue__.receivePbls()` function
 
 
 
