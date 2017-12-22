@@ -1,10 +1,10 @@
 Pebble manager is responsible for direct blockchain interaction with the Pebble \(PBL\) contract.
 
-The source of contract that is used during development located in:  
-`contracts/Pebble.sol` - The contract exactly the same as the live one, except two things, check notes  
-`build/contracts/Pebbles.json` - Compiled, JSON version of the contract
+The source of contract that was used during development is located in:  
+`contracts/Pebble.sol` - This contract is exactly the same as the live one, except for two things - check the notes below  
+`build/contracts/Pebbles.json` - Compiled JSON version of the contract
 
-_Notes: Development contract expects founder address in the constructor, however live contract have it defined already. Also there's additional method for development purpose which is `receivePbls`._
+_Notes: Development contract expects founder address in the constructor, however live contract have it defined already. Also there's an additional method for development purpose which is `receivePbls`._
 
 ---
 
@@ -60,4 +60,4 @@ This is a DEVELOPMENT method that will give PBLs to a user.
 
 `receiver` - wallet address of the user who PBLs should be transferred to
 
-_Note: Keep in mind that this method will only works with the pebble contract that is in the repository and not the live contract, because there's a specific method in the development contracts that does not exist in live._
+_Note: Keep in mind that this method will only work with the pebble contract that is in the repository and not the live contract, because there's a specific method in the development contract that does not exist in the live one._
